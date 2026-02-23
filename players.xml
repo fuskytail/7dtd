@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<persistentplayerdata>
+  <player platform="EOS" userid="00023c8c6a114b65ba063d204640168b" nativeplatform="Steam" nativeuserid="76561199169947823" playername="Soul" playgroup="Standalone" lastlogin="2026-02-21 03:36:58" position="-558,57,751">
+    <acl platform="EOS" userid="000201e8bf5e42a1b2fc7f6836de93bb" />
+    <bedroll pos="-573,67,746" />
+  </player>
+  <player platform="EOS" userid="000201e8bf5e42a1b2fc7f6836de93bb" nativeplatform="Steam" nativeuserid="76561198434676534" playername="wacawaca" playgroup="Standalone" lastlogin="2026-02-21 03:36:58" position="-564,56,749">
+    <acl platform="EOS" userid="00023c8c6a114b65ba063d204640168b" />
+    <lpblock pos="729,69,659" />
+    <lpblock pos="-572,67,748" />
+    <backpack id="1895" pos="1154,64,712" timestamp="12219" />
+    <bedroll pos="-571,67,750" />
+  </player>
+</persistentplayerdata>
